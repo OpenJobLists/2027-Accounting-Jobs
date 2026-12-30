@@ -1,14 +1,14 @@
 # 2027 US Accounting, Audit & Tax Jobs: Remote (US)
 
 <p align="center">
-  <img src="https://img.shields.io/badge/26%20US%20Jobs-2563EB?style=for-the-badge" alt="26 US Jobs">
+  <img src="https://img.shields.io/badge/27%20US%20Jobs-2563EB?style=for-the-badge" alt="27 US Jobs">
   <img src="https://img.shields.io/badge/Updated-2026--12--30-10B981?style=for-the-badge" alt="Updated 2026-12-30">
   <a href="https://corebox.fyi/go/job-autofill?s=2027-Accounting-Jobs&utm_source=github&utm_medium=subpage_badge&utm_campaign=2027-Accounting-Jobs&utm_content=remote">
     <img src="https://img.shields.io/badge/Chrome%20Extension-1--Click%20Autofill%20%26%20ATS%20Match-0B2299?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Job Autofill Chrome Extension">
   </a>
 </p>
 
-[Back to 2027 US Accounting, Audit & Tax Jobs](README.md) · [Closed & Archived](ARCHIVE.md) · [All OpenJobLists Lists](https://github.com/OpenJobLists) · *Last synced: 2026-12-30 18:25 UTC*
+[Back to 2027 US Accounting, Audit & Tax Jobs](README.md) · [Closed & Archived](ARCHIVE.md) · [All OpenJobLists Lists](https://github.com/OpenJobLists) · *Last synced: 2026-12-30 18:34 UTC*
 
 ---
 
@@ -17,6 +17,7 @@
 
 | Company | Position | Location | Salary | Apply | Age |
 |---|---|---|---|---|---|
+| <strong>Agresta, Storms & O’Leary, PC</strong> | CAS Supervisor | Indianapolis, IN (Remote) | - | <a href="https://jobs.ashbyhq.com/aso-careers/46f874bc-c14e-42ed-8f86-c32cda982182/application"><img src="https://img.shields.io/badge/Apply-2563EB?style=flat-square" alt="Apply"></a> | 16d |
 | <a href="https://ramp.com"><strong>Ramp</strong></a> | Associate Channel Partner Manager \| Accounting | New York, NY +1 (Remote) | $131k–$145k | <a href="https://jobs.ashbyhq.com/ramp/822faa12-5483-4b4a-8b93-786a5733dbcf/application"><img src="https://img.shields.io/badge/Apply-2563EB?style=flat-square" alt="Apply"></a> | 21d |
 | <strong>Clera</strong> | Accounting Manager | Palo Alto, CA (Remote) | $90k–$110k | <a href="https://jobs.ashbyhq.com/Clera/80f1c4df-c10e-401d-91ef-228e01f2639f/application"><img src="https://img.shields.io/badge/Apply-2563EB?style=flat-square" alt="Apply"></a> | 22d |
 | <strong>Collective</strong> | Senior Accountant | United States (Remote) | $140k–$160k | <a href="https://jobs.ashbyhq.com/collective/562945fc-d439-4ebb-ab7f-f706eeb76580/application"><img src="https://img.shields.io/badge/Apply-2563EB?style=flat-square" alt="Apply"></a> | 22d |
