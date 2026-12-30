@@ -1,7 +1,7 @@
 # 2027 US Accounting, Audit & Tax Jobs
 
 <p align="center">
-  <img src="https://img.shields.io/badge/110%20US%20Jobs-2563EB?style=for-the-badge" alt="110 US Jobs">
+  <img src="https://img.shields.io/badge/116%20US%20Jobs-2563EB?style=for-the-badge" alt="116 US Jobs">
   <img src="https://img.shields.io/badge/Updated-2026--12--30-10B981?style=for-the-badge" alt="Updated 2026-12-30">
   <a href="https://corebox.fyi/go/job-autofill?s=2027-Accounting-Jobs&utm_source=github&utm_medium=readme_badge&utm_campaign=2027-Accounting-Jobs">
     <img src="https://img.shields.io/badge/Chrome%20Extension-1--Click%20Autofill%20%26%20ATS%20Match-0B2299?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Job Autofill Chrome Extension">
@@ -11,14 +11,14 @@
   </a>
 </p>
 
-Daily updated list of US Accounting, Staff Accountant, Audit, Tax, and Controller openings with direct application links. Every link points directly to the employer's application portal. Listings are synced every 12 hours (last synced: 2026-12-30 18:25 UTC) and filtered to US-eligible roles posted within the last 120 days.
+Daily updated list of US Accounting, Staff Accountant, Audit, Tax, and Controller openings with direct application links. Every link points directly to the employer's application portal. Listings are synced every 12 hours (last synced: 2026-12-30 18:34 UTC) and filtered to US-eligible roles posted within the last 120 days.
 
 ### Browse US Positions
 
-- [All US Openings](README.md) (110 active: [Featured Employers](#featured-employers), [All Companies](#all-companies))
+- [All US Openings](README.md) (116 active: [Featured Employers](#featured-employers), [All Companies](#all-companies))
 - [Internships](INTERNSHIPS.md) (3 active)
 - [New Grad & Entry-Level](NEW_GRAD.md) (0 active)
-- [Remote (US)](REMOTE.md) (26 active)
+- [Remote (US)](REMOTE.md) (27 active)
 - [Closed & Archived](ARCHIVE.md) (0 archived)
 - [Structured JSON Feed](data/jobs.json)
 
@@ -68,6 +68,7 @@ Daily updated list of US Accounting, Staff Accountant, Audit, Tax, and Controlle
 
 | Company | Position | Location | Salary | Apply | Age |
 |---|---|---|---|---|---|
+| <strong>Agresta, Storms & O’Leary, PC</strong> | CAS Supervisor | Indianapolis, IN (Remote) | - | <a href="https://jobs.ashbyhq.com/aso-careers/46f874bc-c14e-42ed-8f86-c32cda982182/application"><img src="https://img.shields.io/badge/Apply-2563EB?style=flat-square" alt="Apply"></a> | 16d |
 | <strong>Dailypay</strong> | Accounting Manager | New York, NY | $115k–$151k | <a href="https://jobs.ashbyhq.com/dailypay/1924c61b-7d7a-4a1d-8d27-c21dcbb32eb2/application"><img src="https://img.shields.io/badge/Apply-2563EB?style=flat-square" alt="Apply"></a> | 21d |
 | <strong>Marianaminerals</strong> | Autonomous Operations Controller | Moab, UT | - | <a href="https://jobs.ashbyhq.com/marianaminerals/4a7b974f-954c-4871-aff3-0a2ba8790d54/application"><img src="https://img.shields.io/badge/Apply-2563EB?style=flat-square" alt="Apply"></a> | 21d |
 | <strong>Mudflap</strong> | Corporate Controller | Palo Alto, CA +1 | $250k–$280k | <a href="https://jobs.ashbyhq.com/mudflap/79ceaeb3-f2a8-4d24-993e-b5b59b192abf/application"><img src="https://img.shields.io/badge/Apply-2563EB?style=flat-square" alt="Apply"></a> | 21d |
@@ -77,6 +78,7 @@ Daily updated list of US Accounting, Staff Accountant, Audit, Tax, and Controlle
 | <strong>Illumio</strong> | International Accounting Manager | Sunnyvale, CA | $150k–$180k | <a href="https://jobs.ashbyhq.com/illumio/2ba9d16a-71ae-4c4c-b6f0-c7de88a57b82/application"><img src="https://img.shields.io/badge/Apply-2563EB?style=flat-square" alt="Apply"></a> | 25d |
 | <strong>Assured Guaranty</strong> | Vice President, Life Reinsurance Finance and Operations | New York, NY | - | <a href="https://boards.greenhouse.io/assuredguaranty/jobs/8969481002?gh_jid=8969481002"><img src="https://img.shields.io/badge/Apply-2563EB?style=flat-square" alt="Apply"></a> | 27d |
 | <strong>2U</strong> | Vice President, Corporate Controller | Remote, US | - | <a href="https://job-boards.greenhouse.io/2u/jobs/8962996002"><img src="https://img.shields.io/badge/Apply-2563EB?style=flat-square" alt="Apply"></a> | 28d |
+| <strong>Additive AI</strong> | Corporate Tax Expert | San Francisco, CA | - | <a href="https://jobs.ashbyhq.com/additiveai/67602ef2-281b-45ce-893a-304afd37b4be/application"><img src="https://img.shields.io/badge/Apply-2563EB?style=flat-square" alt="Apply"></a> | 28d |
 | <strong>Gamechanger</strong> | Accountant | New York, NY +1 | $80k–$90k | <a href="https://jobs.ashbyhq.com/gamechanger/a26adb34-b799-4314-9260-21e6d016e6e5/application"><img src="https://img.shields.io/badge/Apply-2563EB?style=flat-square" alt="Apply"></a> | 28d |
 | <strong>Glia</strong> | Tax Manager, State and Local | Remote, US +1 | - | <a href="https://jobs.ashbyhq.com/glia/f9ab66d0-53f1-4e91-b0c0-1cf70c9e5a45/application"><img src="https://img.shields.io/badge/Apply-2563EB?style=flat-square" alt="Apply"></a> | 28d |
 | <strong>Checkout.com</strong> | Senior Tax Associate, US & NORAM | Atlanta, GA | - | <a href="https://jobs.ashbyhq.com/checkout.com/18c7c928-1793-44ac-8693-fccd545c63c1/application"><img src="https://img.shields.io/badge/Apply-2563EB?style=flat-square" alt="Apply"></a> | 29d |
@@ -97,7 +99,7 @@ Daily updated list of US Accounting, Staff Accountant, Audit, Tax, and Controlle
 | <strong>Cascademgt</strong> | Accounting Specialist (One-Year Term) | Kirkland, WA | - | <a href="https://jobs.lever.co/cascademgt/b2b2d8be-145c-45d8-bef3-6ad345eed4b0"><img src="https://img.shields.io/badge/Apply-2563EB?style=flat-square" alt="Apply"></a> | 46d |
 | <strong>Applied</strong> | Finance & Accounting Program Manager | Sunnyvale, CA | $125k–$150k | <a href="https://jobs.ashbyhq.com/applied/e57d6415-b9d5-428e-8d13-a97c83249385/application"><img src="https://img.shields.io/badge/Apply-2563EB?style=flat-square" alt="Apply"></a> | 47d |
 | <strong>Broccoli</strong> | Senior Accounting Manager | San Francisco, CA | $165k–$195k | <a href="https://jobs.ashbyhq.com/broccoli/124cdfba-9c02-458a-b5ac-280c10d9783c/application"><img src="https://img.shields.io/badge/Apply-2563EB?style=flat-square" alt="Apply"></a> | 47d |
-| <strong>Greenlitecareers</strong> | Senior Accountant | New York, NY | - | <a href="https://jobs.ashbyhq.com/greenlitecareers/80ebf87d-2188-4858-890e-f13e6df4aa60/application"><img src="https://img.shields.io/badge/Apply-2563EB?style=flat-square" alt="Apply"></a> | 47d |
+| <strong>Greenlitecareers</strong> | Senior Accountant | New York, NY | - | <a href="https://jobs.ashbyhq.com/greenlitecareers/80ebf87d-2188-4858-890e-f13e6df4aa60/application"><img src="https://img.shields.io/badge/Apply-2563EB?style=flat-square" alt="Apply"></a> | 48d |
 | <strong>Afterquery</strong> | Controller | San Francisco, CA | $220k–$250k | <a href="https://jobs.ashbyhq.com/AfterQuery/4098a544-8e4b-4fca-b75f-4bdb7e3f2411/application"><img src="https://img.shields.io/badge/Apply-2563EB?style=flat-square" alt="Apply"></a> | 49d |
 | <strong>Crusoe</strong> | Technical Accounting Manager | Denver, CO | - | <a href="https://jobs.ashbyhq.com/Crusoe/95848a9a-f759-4fb3-8372-562a5a8dc012/application"><img src="https://img.shields.io/badge/Apply-2563EB?style=flat-square" alt="Apply"></a> | 49d |
 | <strong>Crusoe</strong> | Technical Accounting Manager | San Francisco, CA | - | <a href="https://jobs.ashbyhq.com/Crusoe/9dc3d208-dee3-4b51-b149-dd75f37c8441/application"><img src="https://img.shields.io/badge/Apply-2563EB?style=flat-square" alt="Apply"></a> | 49d |
@@ -105,6 +107,7 @@ Daily updated list of US Accounting, Staff Accountant, Audit, Tax, and Controlle
 | <strong>Illumio</strong> | Revenue Accounting Manager | Sunnyvale, CA | $150k–$180k | <a href="https://jobs.ashbyhq.com/illumio/6947fd04-ee44-4836-a724-198117d7245b/application"><img src="https://img.shields.io/badge/Apply-2563EB?style=flat-square" alt="Apply"></a> | 50d |
 | <strong>Lambda</strong> | Payroll Analyst | San Jose, CA | $149k–$170k | <a href="https://jobs.ashbyhq.com/Lambda/5fbadd67-6b1c-41ad-b46b-c9f664a7a382/application"><img src="https://img.shields.io/badge/Apply-2563EB?style=flat-square" alt="Apply"></a> | 50d |
 | <strong>Northwoodspace</strong> | Senior Accounting Manager | Torrance, CA | $114k–$155k | <a href="https://jobs.ashbyhq.com/northwoodspace/c94c0dcc-85ba-4b97-a911-f54359b3346e/application"><img src="https://img.shields.io/badge/Apply-2563EB?style=flat-square" alt="Apply"></a> | 50d |
+| <strong>Agresta, Storms & O’Leary, PC</strong> | CAS Staff Accountant | Columbus, OH +1 | - | <a href="https://jobs.ashbyhq.com/aso-careers/30df7550-4779-4f0f-a5f8-1c746019c5ee/application"><img src="https://img.shields.io/badge/Apply-2563EB?style=flat-square" alt="Apply"></a> | 54d |
 | <strong>Collective</strong> | Accounting Advisor | United States (Remote) | $25/hr | <a href="https://jobs.ashbyhq.com/collective/ff285c28-960d-4f99-a798-5c86d65ee9a9/application"><img src="https://img.shields.io/badge/Apply-2563EB?style=flat-square" alt="Apply"></a> | 54d |
 | <strong>Homebase</strong> | Payroll Tax Specialist | Houston, TX | $69k–$81k | <a href="https://jobs.ashbyhq.com/homebase/6e96fb1a-a027-4c82-9f61-91e7bcff9990/application"><img src="https://img.shields.io/badge/Apply-2563EB?style=flat-square" alt="Apply"></a> | 54d |
 | <strong>Ironcladhq</strong> | Accounting Manager | San Francisco, CA | $100k–$145k | <a href="https://jobs.ashbyhq.com/ironcladhq/de20c185-fefa-472d-a0ed-3afabccf9403/application"><img src="https://img.shields.io/badge/Apply-2563EB?style=flat-square" alt="Apply"></a> | 54d |
@@ -114,6 +117,7 @@ Daily updated list of US Accounting, Staff Accountant, Audit, Tax, and Controlle
 | <strong>Pebl</strong> | Senior Accountant | United States (Remote) | $100k–$120k | <a href="https://jobs.ashbyhq.com/pebl/f5dc2098-8d1c-42c1-b989-7adeb61b2c2f/application"><img src="https://img.shields.io/badge/Apply-2563EB?style=flat-square" alt="Apply"></a> | 55d |
 | <strong>Northwoodspace</strong> | Cost Accounting Manager | Torrance, CA | $112k–$184k | <a href="https://jobs.ashbyhq.com/northwoodspace/6f365990-c63e-442d-9e43-f33797562a77/application"><img src="https://img.shields.io/badge/Apply-2563EB?style=flat-square" alt="Apply"></a> | 56d |
 | <strong>Parallel</strong> | Accounting Manager | San Francisco, CA +1 | $175k–$225k | <a href="https://jobs.ashbyhq.com/parallel/548910bb-5cc1-41ff-9a86-002b90f06595/application"><img src="https://img.shields.io/badge/Apply-2563EB?style=flat-square" alt="Apply"></a> | 56d |
+| <strong>Starcompliance</strong> | Accounting Manager | Rockville, MD | $140k–$150k | <a href="https://jobs.lever.co/starcompliance/b8e9b008-35d4-4078-936c-ca82d899d5b5"><img src="https://img.shields.io/badge/Apply-2563EB?style=flat-square" alt="Apply"></a> | 56d |
 | <strong>Liveflow</strong> | Forward Deployed Accountant | New York, NY | - | <a href="https://jobs.ashbyhq.com/liveflow/06eb0ffe-e651-4e1b-9d0a-3d371053d539/application"><img src="https://img.shields.io/badge/Apply-2563EB?style=flat-square" alt="Apply"></a> | 57d |
 | <strong>1x</strong> | Vice President Finance - Corporate Controller | San Carlos, CA | $320k–$335k | <a href="https://jobs.ashbyhq.com/1x/e0a769bf-b776-4bb7-b8f3-6b081519f85d/application"><img src="https://img.shields.io/badge/Apply-2563EB?style=flat-square" alt="Apply"></a> | 62d |
 | <strong>Crusoe</strong> | Accounting Manager, Leases | Denver, CO | - | <a href="https://jobs.ashbyhq.com/Crusoe/fbbe6b53-4c75-4d8a-badb-73e547176152/application"><img src="https://img.shields.io/badge/Apply-2563EB?style=flat-square" alt="Apply"></a> | 62d |
@@ -143,6 +147,8 @@ Daily updated list of US Accounting, Staff Accountant, Audit, Tax, and Controlle
 | <strong>Parallel</strong> | Controller | San Francisco, CA +1 | $300k–$400k | <a href="https://jobs.ashbyhq.com/parallel/055cd8fd-ac80-4d76-9aa4-abcfc3244c87/application"><img src="https://img.shields.io/badge/Apply-2563EB?style=flat-square" alt="Apply"></a> | 85d |
 | <strong>Periodic Labs</strong> | Controller | Menlo Park, CA | - | <a href="https://jobs.ashbyhq.com/periodic-labs/6c188bbb-1f81-4145-aac3-28cb0e47e3cc/application"><img src="https://img.shields.io/badge/Apply-2563EB?style=flat-square" alt="Apply"></a> | 85d |
 | <strong>Generalintuition Medal</strong> | Senior Accountant | New York, NY | $110k–$150k | <a href="https://jobs.ashbyhq.com/generalintuition-medal/6d362a43-84f6-49b4-af68-e467878462b1/application"><img src="https://img.shields.io/badge/Apply-2563EB?style=flat-square" alt="Apply"></a> | 91d |
+| <strong>Agresta, Storms & O’Leary, PC</strong> | Audit Associate | Indianapolis, IN +1 | - | <a href="https://jobs.ashbyhq.com/aso-careers/11a79767-9451-42e8-b5ac-8a81eb39fb92/application"><img src="https://img.shields.io/badge/Apply-2563EB?style=flat-square" alt="Apply"></a> | 93d |
+| <strong>Agresta, Storms & O’Leary, PC</strong> | Audit Senior Associate | Indianapolis, IN +1 | - | <a href="https://jobs.ashbyhq.com/aso-careers/7afeec4a-d17f-470b-86fd-af8728e651f0/application"><img src="https://img.shields.io/badge/Apply-2563EB?style=flat-square" alt="Apply"></a> | 93d |
 | <strong>Applied</strong> | Technical Revenue Accounting Manager | Sunnyvale, CA | $155k–$190k | <a href="https://jobs.ashbyhq.com/applied/2872ab93-db4c-4a8a-a1f2-e76550743b6c/application"><img src="https://img.shields.io/badge/Apply-2563EB?style=flat-square" alt="Apply"></a> | 93d |
 | <strong>Compa</strong> | VP of Finance | Irvine, CA | $200k–$250k | <a href="https://jobs.ashbyhq.com/compa/3bd087b8-3756-4edb-8a88-0351c586f541/application"><img src="https://img.shields.io/badge/Apply-2563EB?style=flat-square" alt="Apply"></a> | 93d |
 | <strong>Hadrian Automation</strong> | Director, Accounting Systems | Los Angeles, CA +1 | $250k–$300k | <a href="https://jobs.ashbyhq.com/hadrian-automation/51e7ddda-11d2-48df-af58-b598936b3de0/application"><img src="https://img.shields.io/badge/Apply-2563EB?style=flat-square" alt="Apply"></a> | 93d |
