@@ -2,13 +2,13 @@
 
 <p align="center">
   <img src="https://img.shields.io/badge/3%20US%20Jobs-2563EB?style=for-the-badge" alt="3 US Jobs">
-  <img src="https://img.shields.io/badge/Updated-2026--12--31-10B981?style=for-the-badge" alt="Updated 2026-12-31">
+  <img src="https://img.shields.io/badge/Updated-2027--01--01-10B981?style=for-the-badge" alt="Updated 2027-01-01">
   <a href="https://corebox.fyi/go/job-autofill?s=2027-Accounting-Jobs&utm_source=github&utm_medium=subpage_badge&utm_campaign=2027-Accounting-Jobs&utm_content=internships">
     <img src="https://img.shields.io/badge/Chrome%20Extension-1--Click%20Autofill%20%26%20ATS%20Match-0B2299?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Job Autofill Chrome Extension">
   </a>
 </p>
 
-[Back to 2027 US Accounting, Audit & Tax Jobs](README.md) · [Closed & Archived](ARCHIVE.md) · [All OpenJobLists Lists](https://github.com/OpenJobLists) · *Last synced: 2026-12-31 06:33 UTC*
+[Back to 2027 US Accounting, Audit & Tax Jobs](README.md) · [Closed & Archived](ARCHIVE.md) · [All OpenJobLists Lists](https://github.com/OpenJobLists) · *Last synced: 2027-01-01 08:30 UTC*
 
 ---
 
@@ -17,6 +17,6 @@
 
 | Company | Position | Location | Salary | Apply | Age |
 |---|---|---|---|---|---|
-| <strong>Blockhouse</strong> | Accounting Intern | New York, NY | - | <a href="https://jobs.ashbyhq.com/blockhouse/ffd954f2-ab2d-4a88-a15b-d77dfa05839a/application"><img src="https://img.shields.io/badge/Apply-2563EB?style=flat-square" alt="Apply"></a> | 55d |
-| <strong>Base Power</strong> | Accounting Intern | Austin, TX | - | <a href="https://jobs.ashbyhq.com/base-power/1b275bc7-7ea3-49f2-a41a-209431458d36/application"><img src="https://img.shields.io/badge/Apply-2563EB?style=flat-square" alt="Apply"></a> | 105d |
-| <strong>Ibotta</strong> | Accounting Intern | Denver, CO | $25/hr | <a href="https://jobs.ashbyhq.com/ibotta/f8880452-62af-4b0d-96ab-6e0943dd4fbf/application"><img src="https://img.shields.io/badge/Apply-2563EB?style=flat-square" alt="Apply"></a> | 111d |
+| <strong>Blockhouse</strong> | Accounting Intern | New York, NY | - | <a href="https://jobs.ashbyhq.com/blockhouse/ffd954f2-ab2d-4a88-a15b-d77dfa05839a/application"><img src="https://img.shields.io/badge/Apply-2563EB?style=flat-square" alt="Apply"></a> | 56d |
+| <strong>Base Power</strong> | Accounting Intern | Austin, TX | - | <a href="https://jobs.ashbyhq.com/base-power/1b275bc7-7ea3-49f2-a41a-209431458d36/application"><img src="https://img.shields.io/badge/Apply-2563EB?style=flat-square" alt="Apply"></a> | 106d |
+| <strong>Ibotta</strong> | Accounting Intern | Denver, CO | $25/hr | <a href="https://jobs.ashbyhq.com/ibotta/f8880452-62af-4b0d-96ab-6e0943dd4fbf/application"><img src="https://img.shields.io/badge/Apply-2563EB?style=flat-square" alt="Apply"></a> | 112d |
